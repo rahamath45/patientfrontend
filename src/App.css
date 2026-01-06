@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+/* Global styles */
+body {
+  @apply bg-slate-100 text-slate-800 antialiased;
+}
+
+/* Card layout */
+.card {
+  @apply bg-white border border-slate-200 rounded-2xl p-6 shadow-sm;
+}
+
+.card-title {
+  @apply text-lg font-semibold text-slate-900 mb-4;
+}
+
+/* Form inputs */
+.form-input {
+  @apply w-full rounded-xl border border-slate-300 px-4 py-2.5
+         focus:outline-none focus:ring-2 focus:ring-blue-600;
+}
+
+/* Primary button */
+.primary-btn {
+  @apply bg-blue-600 text-white px-6 py-2.5 rounded-xl font-medium
+         hover:bg-blue-700 transition disabled:opacity-50;
+}
+
+/* Auth pages */
+.auth-card {
+  @apply w-full max-w-md bg-white p-8 rounded-2xl shadow-sm
+         border border-slate-200;
+}
+
+.auth-title {
+  @apply text-2xl font-semibold mb-6 text-slate-900;
+}
+
+.auth-input {
+  @apply w-full rounded-xl border border-slate-300 px-4 py-2.5 mb-3
+         focus:outline-none focus:ring-2 focus:ring-blue-600;
+}
